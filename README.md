@@ -16,6 +16,17 @@
 >
 > Constat établi à partir du schéma, du code et des fiches techniques. Rien n'a été vérifié sur carte.
 
+> [!CAUTION]
+> **Not for sale. / Carte à ne pas vendre.**
+>
+> **EN:** this board must not be sold until the power input is fixed and tested on real hardware. Until then: 9 V maximum, on XT30 or USB-C, never both at once. The motor supply track is only 0.2 mm wide, about 0.5 A by calculation: limit the current of your power supply.
+>
+> **FR :** cette carte ne doit pas être vendue avant la correction de l'entrée d'alimentation et un essai réel. D'ici là : 9 V au maximum, par XT30 ou par USB-C, jamais les deux ensemble. La piste qui alimente le moteur ne fait que 0,2 mm, soit environ 0,5 A par calcul : limitez le courant de votre alimentation.
+>
+> The firmware in this repository now reads the sensor at 0x40, keeps the motor off if it does not answer, and declares 9 V. **Not tested on a board.** / Le firmware de ce dépôt lit maintenant le capteur à l'adresse 0x40, laisse le moteur coupé s'il ne répond pas et déclare 9 V. **Non testé sur carte.**
+>
+> [Input protection study / Étude de la protection d'entrée](Docs/protection-entree-Q1.md) (FR)
+
 <p align="center">
 
  [![IMAGE ALT TEXT](http://img.youtube.com/vi/xt2y6jAOXSE/0.jpg)](https://www.youtube.com/watch?v=xt2y6jAOXSE "DRV8316 + RP2040 | SimpleFOC | MTR Tiny Motor Driver")
