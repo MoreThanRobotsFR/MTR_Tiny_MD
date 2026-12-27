@@ -18,6 +18,12 @@
 #define DRV8316_CSENSE_C    28
 #define DRV8316_VREF_ADC    29
 
+// Supply voltage declared to SimpleFOC [V]. Must match the real supply.
+// 9 V maximum on board revision 1.2.2: Q1 (AO3401A) sees the whole input voltage
+// between gate and source, 12 V absolute maximum. See Docs/protection-entree-Q1.md.
+// The firmware refuses to start the motor above TMD_SUPPLY_MAX_V (tmd_safety.h).
+#define SUPPLY_VOLTAGE      9.0f
+
 int Red = 0;
 int Green = 0;
 int Blue = 0;
