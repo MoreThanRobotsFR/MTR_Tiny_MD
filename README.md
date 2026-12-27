@@ -3,16 +3,16 @@
 > [!WARNING]
 > **Warning: do not power this board from 24 V until it is fixed.**
 >
-> - **Power input:** protection transistor Q1 (AO3401A) is rated for 12 V maximum between gate and source. Its gate is tied directly to ground, so the limit is exceeded above roughly 12 V. The published firmware nevertheless declares 24 V.
-> - **Magnetic sensor:** the board carries an AS5600L, at I2C address 0x40 by default. The published firmware queries address 0x36, used by the AS5600. As is, it does not read the on-board sensor.
+> - **Power input:** protection transistor Q1 (AO3401A) is rated for 12 V maximum between gate and source. Its gate is tied directly to ground, so the limit is exceeded above roughly 12 V. Firmware published before December 27, 2026 nevertheless declares 24 V.
+> - **Magnetic sensor:** the board carries an AS5600L, at I2C address 0x40 by default. Firmware published before December 27, 2026 queries address 0x36, used by the AS5600, and does not read the on-board sensor.
 >
 > Based on the schematic, code, and datasheets. Nothing has been verified on a board.
 
 > [!WARNING]
 > **Avertissement : n'alimentez pas cette carte en 24 V avant correction.**
 >
-> - **Entrée d'alimentation :** le transistor de protection Q1 (AO3401A) supporte au maximum 12 V entre grille et source. Sa grille est reliée directement à la masse : la limite est donc dépassée au-delà d'environ 12 V. Le firmware publié déclare pourtant 24 V.
-> - **Capteur magnétique :** la carte porte un AS5600L, à l'adresse I2C 0x40 par défaut. Le firmware publié interroge l'adresse 0x36, celle de l'AS5600. Tel quel, il ne lit pas le capteur soudé.
+> - **Entrée d'alimentation :** le transistor de protection Q1 (AO3401A) supporte au maximum 12 V entre grille et source. Sa grille est reliée directement à la masse : la limite est donc dépassée au-delà d'environ 12 V. Le firmware publié avant le 27 décembre 2026 déclare pourtant 24 V.
+> - **Capteur magnétique :** la carte porte un AS5600L, à l'adresse I2C 0x40 par défaut. Le firmware publié avant le 27 décembre 2026 interroge l'adresse 0x36, celle de l'AS5600, et ne lit pas le capteur soudé.
 >
 > Constat établi à partir du schéma, du code et des fiches techniques. Rien n'a été vérifié sur carte.
 
